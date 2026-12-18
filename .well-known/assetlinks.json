@@ -1,11 +1,15 @@
 [
   {
-    "relation": ["delegate_permission/common.handle_all_urls"],
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
     "target": {
       "namespace": "android_app",
       "package_name": "io.github.watchvideoss.procalc",
       "sha256_cert_fingerprints": [
-        "00:00:00:00:00:00:00:00:00:00:00:00:00:00:00:00:00:00:00:00:00:00:00:00:00:00:00:00:00:00:00:00"
+        "D0:E0:EA:8E:C2:DF:94:53:93:EB:65:F7:6E:3B:3C:9E:89:F3:F6:6C:08:D1:92:1F:1F:F8:67:A3:0D:C7:D7:13",
+        "8A:07:0E:5B:CB:2E:84:94:8E:90:F9:57:E1:A0:77:22:87:A7:92:0B:FD:65:33:53:B6:14:10:AF:08:B9:8A:8F",
+        "3E:CD:B1:DC:39:E2:3D:26:B6:F2:5D:A9:7F:63:FE:FD:23:D1:64:A0:7B:6F:9D:42:4B:F8:E1:59:17:FB:FC:34"
       ]
     }
   }
